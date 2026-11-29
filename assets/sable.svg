@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Sable, a near-black sable with a cream chest patch, holding a fine paintbrush">
+  <!-- Sable mascot: flat vector, near-black fur, cream chest, amber eyes, paintbrush -->
+  <path d="M28 188 C 14 150, 30 118, 62 112 C 44 138, 44 164, 62 184 Z" fill="#232328"/>
+  <ellipse cx="100" cy="130" rx="62" ry="58" fill="#1b1b1f"/>
+  <ellipse cx="100" cy="150" rx="34" ry="30" fill="#f6ecd9"/>
+  <path d="M62 46 L52 6 L90 28 Z" fill="#1b1b1f"/>
+  <path d="M138 46 L148 6 L110 28 Z" fill="#1b1b1f"/>
+  <path d="M66 38 L60 18 L80 30 Z" fill="#8a6a52"/>
+  <path d="M134 38 L140 18 L120 30 Z" fill="#8a6a52"/>
+  <circle cx="100" cy="74" r="48" fill="#1b1b1f"/>
+  <ellipse cx="100" cy="94" rx="21" ry="13" fill="#f6ecd9"/>
+  <path d="M91 86 L109 86 L100 97 Z" fill="#2e2e34"/>
+  <path d="M100 97 Q 100 104, 92 104 M100 97 Q 100 104, 108 104" fill="none" stroke="#2e2e34" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="81" cy="70" r="7.5" fill="#f7b465"/>
+  <circle cx="119" cy="70" r="7.5" fill="#f7b465"/>
+  <circle cx="81" cy="70" r="3.5" fill="#171714"/>
+  <circle cx="119" cy="70" r="3.5" fill="#171714"/>
+  <circle cx="83.5" cy="67.5" r="1.6" fill="#fff8e6"/>
+  <circle cx="121.5" cy="67.5" r="1.6" fill="#fff8e6"/>
+  <g stroke="#f6ecd9" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
+    <line x1="72" y1="92" x2="46" y2="86"/>
+    <line x1="72" y1="97" x2="48" y2="98"/>
+    <line x1="128" y1="92" x2="154" y2="86"/>
+    <line x1="128" y1="97" x2="152" y2="98"/>
+  </g>
+  <g transform="rotate(32 152 148)">
+    <rect x="148" y="122" width="8" height="56" rx="4" fill="#c89b6a"/>
+    <rect x="148" y="112" width="8" height="12" fill="#c9c9c9"/>
+    <path d="M148 112 L156 112 L152 94 Z" fill="#8b7bb8"/>
+    <circle cx="152" cy="92" r="4" fill="#8b7bb8"/>
+  </g>
+</svg>
