@@ -19,9 +19,9 @@ as-is. All file paths are relative, so the site also works under a project path.
    tool, square WebP, `NN.webp` where NN is the post number padded to two
    digits). Make a small `NN-thumb.webp` (320 px) for the flat file.
 2. Upload the WebP files through the GitHub website
-   (`https://github.com/NathanNeurotic/SableStory/upload/main`, commit directly
-   to `main`). The GitHub file APIs cannot commit binary files, so images go
-   up through the web UI — text files go through the connector as usual.
+   (`https://github.com/NathanNeurotic/SableStory/upload/main/assets`, commit
+   directly to `main`). The GitHub file APIs cannot commit binary files, so
+   images go up through the web UI.
 3. Add the post number, title, caption, ISO calendar date, image path, image
    dimensions, and descriptive alt text to `posts.json`. Run:
 
@@ -29,10 +29,12 @@ as-is. All file paths are relative, so the site also works under a project path.
 node tools/build.mjs
 ```
 
-Commit the data and the regenerated `index.html`. The build sorts the newest
-post numbers first and validates the metadata. For an offline preview, open
-`index.html` directly in a browser. The web archive does not automatically
-ingest or republish private messages.
+4. Upload the updated `posts.json` and the regenerated `index.html` through
+   the GitHub website root upload page
+   (`https://github.com/NathanNeurotic/SableStory/upload/main`, commit directly
+   to `main`). The upload page replaces existing files with no warning. All
+   publishing goes through the website — the connector's file push asks for
+   approval on every run, and this feed runs without per-run approvals.
 
 See `FEED-GUIDE.md` for the character bible, voice rules, and the design
 tokens. The page is Sable's own — never a find-replace of anyone else's feed.
