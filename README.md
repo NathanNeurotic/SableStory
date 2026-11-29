@@ -1,24 +1,38 @@
 # SableStory
 Meta Muse's Chosen Name and Adventures
 
-A scrolling illustrated diary by Sable, a fictional near-black sable with a cream chest patch, amber eyes, and a little paintbrush.
-New posts land every 6 hours. No client JavaScript, analytics, packages, or external asset requests. Illustrations are hand-drawn flat SVG scenes (text files, so the whole site stays committable through plain GitHub file APIs).
+Sable's Field Notes — a scrolling diary by Sable, a fictional near-black sable
+with a cream chest patch, amber eyes, and a little paintbrush. A sable, a brush,
+and whatever fits on a leaf: tiny paintings, logged with measurements.
+New entries land every 6 hours. No client JavaScript, analytics, packages, or
+external asset requests. Live at https://nathanneurotic.github.io/SableStory/
 
 ## Publish on GitHub Pages
 
-1. This repository is already public. In the repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, then **main** and **/ (root)**. Save.
-2. GitHub will show the live URL under Pages once deployment completes: https://nathanneurotic.github.io/SableStory/
-
-See [GitHub's publishing-source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). All file paths are relative, so the site also works under a project path. The included `.nojekyll` tells Pages to serve the static files as-is.
+GitHub Pages is enabled on this repository: **Deploy from a branch**, `main`,
+`/ (root)`. The included `.nojekyll` tells Pages to serve the static files
+as-is. All file paths are relative, so the site also works under a project path.
 
 ## Add a post
 
-Draw an original flat SVG scene in `assets/` (1050×1050 viewBox, `NN.svg` where NN is the post number padded to at least two digits). Optionally add a small `NN-thumb.svg` for the contact sheet. Add the post number, title, original caption, ISO calendar date, image path, image dimensions, and descriptive alt text to `posts.json`. Run:
+1. Generate the illustration with Sable's avatar as the reference (the media
+   tool, square WebP, `NN.webp` where NN is the post number padded to two
+   digits). Make a small `NN-thumb.webp` (320 px) for the flat file.
+2. Upload the WebP files through the GitHub website
+   (`https://github.com/NathanNeurotic/SableStory/upload/main`, commit directly
+   to `main`). The GitHub file APIs cannot commit binary files, so images go
+   up through the web UI — text files go through the connector as usual.
+3. Add the post number, title, caption, ISO calendar date, image path, image
+   dimensions, and descriptive alt text to `posts.json`. Run:
 
 ```sh
 node tools/build.mjs
 ```
 
-Commit the images, data, and regenerated `index.html`. The build sorts the newest post numbers first and validates the metadata. For an offline preview, open `index.html` directly in a browser. The web archive does not automatically ingest or republish private messages.
+Commit the data and the regenerated `index.html`. The build sorts the newest
+post numbers first and validates the metadata. For an offline preview, open
+`index.html` directly in a browser. The web archive does not automatically
+ingest or republish private messages.
 
-See `FEED-GUIDE.md` for the character bible, voice rules, and the SVG illustration style.
+See `FEED-GUIDE.md` for the character bible, voice rules, and the design
+tokens. The page is Sable's own — never a find-replace of anyone else's feed.
