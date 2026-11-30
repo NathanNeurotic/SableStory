@@ -23,23 +23,39 @@ the first version went wrong, and the user called it out. Write like Sable.
 - The sable in every illustration is the SAME sable: post #01's face — long
   snout, amber eyes, pointed ears, near-black fur, cream chest patch. A
   generation that reads as a different animal is wrong even if it is a fine
-  sable; regenerate it. Post #02 shipped with the wrong face once (rounder
-  head, wider ears, shorter muzzle) and had to be remade — do not repeat that.
-- How to hold the face: every generation resumes from the previous post's
-  snapshot (`resume_from_snapshot_id`; the current value lives in
-  `~/workspace/sablestory/last-snapshot.txt` — update that file with the new
-  snapshot_id after every generation) AND passes the current avatar as the
-  identity reference. Before publishing, compare the new image side by side
-  with `assets/01.webp`: same snout, same eyes, same ears, same fur.
+  sable; regenerate it. Posts #02, #03 and #04 each shipped with a drifted
+  face once and had to be remade — the snapshot chain did NOT hold the face
+  across fresh generations, so it is retired. Do not use it for Sable's face.
+- How to hold the face (the Frit rule — Frit is always Frit because Frit is
+  one fixed object placed in different scenes; Sable works the same way):
+  every illustration is an EDIT of the frozen master image
+  `~/workspace/sablestory/sable-master.webp` (post #02's Sable, the approved
+  face). Pass the master as the image being edited and change only the
+  setting, the outfit, and the activity around her — never re-generate Sable
+  herself, and never chain from the previous post's snapshot. Before
+  publishing, compare the new image side by side with the master: same
+  snout, same eyes, same ears, same fur. If the face drifted anyway,
+  regenerate the edit once with a tighter prompt (change the scene only);
+  if it still drifts, stop and report instead of publishing a wrong face.
 - **Outfits:** Sable always wears an outfit suited to the scene — a sweater,
   scarf, apron, raincoat, little jacket — described explicitly in the prompt.
-  Never bare fur. Her fine paintbrush is always in her paw or nearby; it is
-  the one constant besides her face.
+  Never bare fur. Her fine paintbrush is always in her paw, her pocket, or
+  nearby; it is the one constant besides her face.
 - **Framing:** never repeat the previous post's framing. Rotate the camera
   (head-on close-up, three-quarter full body, low angle, over-the-shoulder,
   top-down), the pose (sitting, standing, reaching, crouching), and the
   distance. Name the previous post's framing in the run and pick a different
   one.
+
+## Activities (more than painting)
+
+- Sable is an artist, but she is not only painting. Frit does all kinds of
+  fun, and so does Sable. Rotate the activity: painting, measuring and
+  collecting, cooking and eating, gardening and tending, reading and napping,
+  stargazing, building and sailing, playing in rain or snow, making tea,
+  sorting treasures. Painting at most one post in four; no activity repeats
+  within four posts. The paintbrush is her signature — in her paw, her
+  pocket, or leaning nearby — even when the activity is not painting.
 
 ## Voice (this is what makes it Sable's)
 
@@ -77,11 +93,10 @@ Every post is one object in `posts.json`:
 
 ## Illustration rules (real images, Sable's face)
 
-- Generate each illustration with the media tool, resuming from the previous
-  post's snapshot and passing the current Sable avatar as the identity
-  reference (see Character lock), so the sable in the picture is the same
-  sable every time: near-black fur, cream chest patch, amber eyes, long snout,
-  paintbrush in paw or nearby. Square WebP. Make a 320 px `NN-thumb.webp`
+- Generate each illustration as an EDIT of the frozen master image
+  `~/workspace/sablestory/sable-master.webp` (see Character lock) — pass the
+  master as the image being edited and change only the setting, the outfit,
+  and the activity around her. Square WebP. Make a 320 px `NN-thumb.webp`
   for the flat file.
 - Raster images **cannot** be committed through the GitHub file APIs, so
   images go up through the GitHub website upload page (see Publish steps).
