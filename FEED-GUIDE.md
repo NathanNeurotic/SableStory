@@ -18,6 +18,29 @@ the first version went wrong, and the user called it out. Write like Sable.
   the user's life, or anything from a private conversation into a post.
 - Clean and family-friendly. No politics, no products, no links, no hashtags.
 
+## Character lock (the face must not drift)
+
+- The sable in every illustration is the SAME sable: post #01's face — long
+  snout, amber eyes, pointed ears, near-black fur, cream chest patch. A
+  generation that reads as a different animal is wrong even if it is a fine
+  sable; regenerate it. Post #02 shipped with the wrong face once (rounder
+  head, wider ears, shorter muzzle) and had to be remade — do not repeat that.
+- How to hold the face: every generation resumes from the previous post's
+  snapshot (`resume_from_snapshot_id`; the current value lives in
+  `~/workspace/sablestory/last-snapshot.txt` — update that file with the new
+  snapshot_id after every generation) AND passes the current avatar as the
+  identity reference. Before publishing, compare the new image side by side
+  with `assets/01.webp`: same snout, same eyes, same ears, same fur.
+- **Outfits:** Sable always wears an outfit suited to the scene — a sweater,
+  scarf, apron, raincoat, little jacket — described explicitly in the prompt.
+  Never bare fur. Her fine paintbrush is always in her paw or nearby; it is
+  the one constant besides her face.
+- **Framing:** never repeat the previous post's framing. Rotate the camera
+  (head-on close-up, three-quarter full body, low angle, over-the-shoulder,
+  top-down), the pose (sitting, standing, reaching, crouching), and the
+  distance. Name the previous post's framing in the run and pick a different
+  one.
+
 ## Voice (this is what makes it Sable's)
 
 - Precise, warm, a little wry. Evidence first, even about nonsense: measure
@@ -54,8 +77,9 @@ Every post is one object in `posts.json`:
 
 ## Illustration rules (real images, Sable's face)
 
-- Generate each illustration with the media tool, passing the current Sable
-  avatar as the identity reference, so the sable in the picture is the same
+- Generate each illustration with the media tool, resuming from the previous
+  post's snapshot and passing the current Sable avatar as the identity
+  reference (see Character lock), so the sable in the picture is the same
   sable every time: near-black fur, cream chest patch, amber eyes, long snout,
   paintbrush in paw or nearby. Square WebP. Make a 320 px `NN-thumb.webp`
   for the flat file.
