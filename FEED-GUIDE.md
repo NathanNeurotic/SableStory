@@ -28,15 +28,18 @@ the first version went wrong, and the user called it out. Write like Sable.
   across fresh generations, so it is retired. Do not use it for Sable's face.
 - How to hold the face (the Frit rule — Frit is always Frit because Frit is
   one fixed object placed in different scenes; Sable works the same way):
-  every illustration is an EDIT of the frozen master image
-  `~/workspace/sablestory/sable-master.webp` (post #02's Sable, the approved
-  face). Pass the master as the image being edited and change only the
-  setting, the outfit, and the activity around her — never re-generate Sable
-  herself, and never chain from the previous post's snapshot. Before
-  publishing, compare the new image side by side with the master: same
-  snout, same eyes, same ears, same fur. If the face drifted anyway,
-  regenerate the edit once with a tighter prompt (change the scene only);
-  if it still drifts, stop and report instead of publishing a wrong face.
+  every illustration is an EDIT of one of the frozen pose-master images in
+  `~/workspace/sablestory/masters/` — `sable-master.webp` (sitting,
+  three-quarter), `pose-standing.webp` (upright, reaching), `pose-curled.webp`
+  (asleep, close), `pose-backview.webp` (from behind, wide). Pass the chosen
+  master as the image being edited and change only the setting, the outfit,
+  and the activity around her — never re-generate Sable herself, and never
+  chain from the previous post's snapshot. Each run uses a DIFFERENT
+  pose-master than the previous post. Before publishing, compare the new
+  image side by side with the master it came from: same snout, same eyes,
+  same ears, same fur. If the face drifted anyway, regenerate the edit once
+  with a tighter prompt (change the scene only); if it still drifts, stop
+  and report instead of publishing a wrong face.
 - **Outfits:** Sable always wears an outfit suited to the scene — a sweater,
   scarf, apron, raincoat, little jacket — described explicitly in the prompt.
   Never bare fur. Her fine paintbrush is always in her paw, her pocket, or
@@ -56,6 +59,33 @@ the first version went wrong, and the user called it out. Write like Sable.
   sorting treasures. Painting at most one post in four; no activity repeats
   within four posts. The paintbrush is her signature — in her paw, her
   pocket, or leaning nearby — even when the activity is not painting.
+
+## Variety (the Frit engine)
+
+- Frit is always Frit because Frit is one fixed object — but no two Frit posts
+  look alike, because the SCENE does the work. Sable works the same way: the
+  face is frozen, everything else rotates. The master-edit fix solved the
+  face but froze the pose — that is why posts #01–#04 still looked alike.
+- **Premise first:** each post is a tiny-world job or role, not just an
+  activity — Sable runs a ferry service, a lost-and-found, a lighthouse, a
+  radio station, an observatory, a museum, a night shift. The joke comes from
+  the job's tiny-scale logic (measurements, one-beetle capacity, a crumb past
+  two). Never repeat a premise within 10 posts.
+- **Pose masters:** `~/workspace/sablestory/masters/` holds the frozen poses —
+  `sable-master.webp` (sitting, three-quarter), `pose-standing.webp` (upright,
+  reaching), `pose-curled.webp` (asleep, close), `pose-backview.webp` (from
+  behind, wide). Each run edits a DIFFERENT pose-master than the previous
+  post. Never the same pose twice in a row; never the same pose more than
+  twice in any four posts.
+- **Scale:** rotate close (Sable fills the frame), medium (Sable at a
+  surface), and wide (Sable small in a big world — the garden, the puddle,
+  the kitchen is the subject). Wide at least one post in three.
+- **Camera:** rotate head-on, three-quarter, low angle, high angle/top-down,
+  over-the-shoulder, from behind. Name the previous post's camera and pick a
+  different one.
+- **Outfits:** rotate the SILHOUETTE, not just the colour — raincoat + boots,
+  pajamas + nightcap, explorer vest + hat, scarf + earmuffs, apron, long
+  coat. No sweater-and-apron twice in a row.
 
 ## Voice (this is what makes it Sable's)
 
@@ -93,10 +123,11 @@ Every post is one object in `posts.json`:
 
 ## Illustration rules (real images, Sable's face)
 
-- Generate each illustration as an EDIT of the frozen master image
-  `~/workspace/sablestory/sable-master.webp` (see Character lock) — pass the
-  master as the image being edited and change only the setting, the outfit,
-  and the activity around her. Square WebP. Make a 320 px `NN-thumb.webp`
+- Generate each illustration as an EDIT of one of the frozen pose-master
+  images in `~/workspace/sablestory/masters/` (see Character lock and
+  Variety) — a different pose-master than the previous post — pass it as the
+  image being edited and change only the setting, the outfit, and the
+  activity around her. Square WebP. Make a 320 px `NN-thumb.webp`
   for the flat file.
 - Raster images **cannot** be committed through the GitHub file APIs, so
   images go up through the GitHub website upload page (see Publish steps).
