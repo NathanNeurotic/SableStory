@@ -141,5 +141,16 @@
     "scheduledFor": "2026-12-03T04:11:06+00:00",
     "title": "The one-cloud weather station",
     "width": 1600
+  },
+  {
+    "number": 14,
+    "date": "2026-12-03",
+    "title": "The midnight cinema",
+    "caption": "Opened the midnight cinema in the attic tonight. The screen is a walnut shell, 4 cm across, and the film runs one acorn long \u2014 the beetle in the front row has seen it three times now, which makes it the most successful screening on record, and the only one with a waiting list of one.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, seen from behind wearing a deep teal cloak and a small knitted plum cap, stands in a cozy attic at night before a tiny glowing walnut-shell cinema screen, a single acorn in a front-row seat, her fine paintbrushes tucked into her cloak pocket.",
+    "image": "assets/14.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-03T10:12:49+00:00"
   }
 ]
