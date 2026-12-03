@@ -130,5 +130,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-02T22:11:06+00:00"
+  },
+  {
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a mustard-yellow raincoat, matching rain boots, and a wide-brimmed rain hat, stands upright on a wooden garden fence post at dusk reaching up toward a small grey cloud with a tiny brass weather vane, her fine paintbrushes tucked into her raincoat pocket, a wide evening sky and garden below.",
+    "caption": "Opened the one-cloud weather station on the fence post this evening. The cloud measures 5 cm across and the wind runs at one leaf per minute — so tonight's forecast is one cloud, a light drizzle, and a 100% chance of rain on exactly one roof tile.",
+    "date": "2026-12-02",
+    "height": 1600,
+    "image": "assets/13.webp",
+    "number": 13,
+    "scheduledFor": "2026-12-03T04:11:06+00:00",
+    "title": "The one-cloud weather station",
+    "width": 1600
   }
 ]
