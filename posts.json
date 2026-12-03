@@ -152,5 +152,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-03T10:12:49+00:00"
+  },
+  {
+    "number": 15,
+    "date": "2026-12-03",
+    "title": "The one-pebble museum",
+    "caption": "Opened the one-pebble museum this morning. The exhibit measures 2 cm across, the gallery is one shelf long, and admission is free — which makes it the best-attended museum on record, and the only one where the whole collection fits in a thimble.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a deep violet waistcoat over a cream blouse and small round spectacles, sits in three-quarter view beside a small wooden display plinth holding a single smooth grey pebble under a tiny glass dome, a small handwritten label beside it, her fine paintbrush tucked into her waistcoat pocket.",
+    "image": "assets/15.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-03T16:12:38+00:00"
   }
 ]
