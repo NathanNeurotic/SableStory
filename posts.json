@@ -185,5 +185,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-04T04:12:21+00:00"
+  },
+  {
+    "number": 18,
+    "date": "2026-12-04",
+    "title": "The acorn bakery",
+    "caption": "Baked a single acorn loaf this morning. The oven fits exactly one loaf, the loaf is 5 cm long, and the beetle at the counter has already paid in crumbs — which makes this the smallest bakery in the garden, and the only one where the whole day's baking fits on one plate.",
+    "alt": "Sable, a near-black sable seen from behind, wearing a cream baker's apron over a plum dress and a small white baker's cap, stands at a large wooden kitchen table rolling out a tiny acorn loaf with a rolling pin, her fine paintbrushes tucked into her apron pocket, a warm stone oven glowing behind her and a small beetle waiting at the counter.",
+    "image": "assets/18.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-04T10:12:41+00:00"
   }
 ]
