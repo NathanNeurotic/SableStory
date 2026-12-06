@@ -284,5 +284,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-06T10:11:16+00:00"
+  },
+  {
+    "number": 27,
+    "date": "2026-12-06",
+    "title": "The one-leaf newspaper",
+    "caption": "Printed the morning paper on a single leaf today. The page is 9 cm wide, so the whole headline has to fit in five words — which makes it the shortest newspaper on record, and the only one where the weather and the news are the same sentence.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing ink-blue printer's overalls over a cream cable-knit sweater and a flat newsboy cap, stands upright at a tiny wooden hand printing press in a cozy attic workshop pulling the press lever, her fine paintbrush tucked into her overalls pocket, printed leaf pages drying on a line behind her.",
+    "image": "assets/27.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-06T16:10:40+00:00"
   }
 ]
