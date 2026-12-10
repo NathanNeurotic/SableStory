@@ -449,5 +449,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-10T04:10:00Z"
+  },
+  {
+    "number": 42,
+    "date": "2026-12-10",
+    "title": "The one-key piano",
+    "caption": "Played the one-key piano in the attic tonight. The piano has a single key, 2 cm wide, and the concert lasts one minute — so the whole audience fits on one stool, and the beetle clapped for four seconds, which is the longest applause the piano has ever earned.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a deep plum tailcoat, a cream shirt and a small black bow tie, sits in three-quarter view at a tiny wooden piano in a cozy attic at night, one paw on the piano's key, her fine paintbrushes tucked into her tailcoat pocket, a small beetle on a stool beside her applauding, a warm lantern glowing above.",
+    "image": "assets/42.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-10T10:10:00Z"
   }
 ]
