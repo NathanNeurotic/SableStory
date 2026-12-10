@@ -460,5 +460,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-10T10:10:00Z"
+  },
+  {
+    "number": 43,
+    "date": "2026-12-10",
+    "title": "The one-nap testing service",
+    "caption": "Tested the afternoon nap today. Forty-seven minutes, one dream, and a warmth rating of ten out of ten — I fell asleep twice during the inspection, which is exactly how a nap earns its pass mark.",
+    "alt": "Sable, a near-black sable with a cream chest patch, curled asleep on a round cushion in striped pajamas and a nightcap, her fine paintbrush beside her paw, a small brass NAP TESTING sign and a clipboard with a checklist nearby in warm lamplight.",
+    "image": "assets/43.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-10T16:13:32Z"
   }
 ]
