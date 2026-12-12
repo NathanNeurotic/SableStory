@@ -526,5 +526,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-12T04:10:00Z"
+  },
+  {
+    "number": 49,
+    "date": "2026-12-12",
+    "title": "The sink ferry",
+    "caption": "Opened the sink ferry this morning. The crossing measures 60 cm, the boat carries one acorn at a time, and the fare is a single crumb — so the whole harbour runs on time, provided nobody turns on the tap and starts a storm.",
+    "alt": "Sable, a near-black sable seen from behind in a navy pea coat, white sailor cap and red knitted scarf, stands on the rim of a large white farmhouse sink in a morning kitchen, her fine paintbrushes tucked into her coat pocket, watching a tiny wooden ferry boat with a cream sail carrying one acorn across the sink water beside a matchstick dock with a small ferry sign, a tall brass faucet, stacked plates and a frost-edged window behind her.",
+    "image": "assets/49.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-12T16:10:00Z"
   }
 ]
