@@ -537,5 +537,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-12T16:10:00Z"
+  },
+  {
+    "number": 50,
+    "date": "2026-12-12",
+    "title": "The night bakery",
+    "caption": "Opened the night bakery tonight. The loaf measures 8 cm and the oven holds exactly one, so the queue moves at the speed of bread — which, measured honestly, is slower than the snow outside and warmer than everything else.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a cream chef's jacket, a plum-striped apron with her fine paintbrushes in the pocket and a puffy white chef's hat, stands upright in a cozy pantry bakery at night reaching up to place a small golden loaf on a wooden shelf beside jars of jam, a glowing brick oven, sacks of flour and a rolling pin nearby, snow falling outside a frosted window.",
+    "image": "assets/50.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-13T04:10:00Z"
   }
 ]
