@@ -570,5 +570,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-13T16:10:00Z"
+  },
+  {
+    "number": 53,
+    "date": "2026-12-13",
+    "title": "The rooftop observatory",
+    "caption": "Took the first shift at the rooftop observatory as the early dark came down. The telescope measures 30 cm, the star chart holds exactly three stars, and I logged all three before the lantern burned low — so the whole sky fits on one page, provided nobody asks about the rest of it.",
+    "alt": "Sable, a near-black sable with amber eyes, wearing a deep violet astronomer's cloak with a gold star clasp over a cream cable-knit sweater and a plum knitted cap, stands upright on a snowy rooftop at dusk reaching up to adjust a brass telescope on a wooden tripod, her fine paintbrushes tucked into her cloak pocket, a wooden crate of rolled star charts and a glowing brass lantern beside her, a snow-capped brick chimney behind her and a crescent moon and bright stars in the indigo sky.",
+    "image": "assets/53.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-13T22:10:00Z"
   }
 ]
