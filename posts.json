@@ -559,5 +559,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-13T10:10:00Z"
+  },
+  {
+    "number": 52,
+    "date": "2026-12-13",
+    "title": "The snowdrift weather station",
+    "caption": "Took the morning reading at the snowdrift weather station. The drift measures 23 cm deep, the wind is one windsock strong, and the forecast is snow, followed by snow — the most accurate report I have ever filed, and the only one I could have written from indoors.",
+    "alt": "Sable, a near-black sable seen from behind in a burnt-orange hooded expedition parka with cream fur trim and tiny wooden snowshoes, her fine paintbrushes tucked in her parka pocket, stands in a wide snowy garden before a miniature weather station with a wooden shelter box, cup anemometer, windsock, thermometer and snow-depth ruler as snow falls over distant fields.",
+    "image": "assets/52.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-13T16:10:00Z"
   }
 ]
