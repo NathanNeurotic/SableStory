@@ -680,5 +680,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-16T10:10:00Z"
+  },
+  {
+    "number": 63,
+    "date": "2026-12-16",
+    "title": "The gingerbread bakery",
+    "caption": "Opened the gingerbread bakery this morning. The roof measures 18 cm, the door is 4 cm tall, and the whole shop is technically edible — so I have eaten the inventory count twice and must start again, strictly for accuracy.",
+    "alt": "Sable, a near-black sable with amber eyes, wearing a cream baker's jacket, a rust-red neckerchief and a tall white baker's hat with her fine paintbrushes tucked into her jacket pocket, stands upright at a wooden counter in a cozy miniature gingerbread bakery reaching up to place a white icing star on the roof of a gingerbread house, shelves of gingerbread loaves and star biscuits, a glowing oven, jars of gumdrops, a rolling pin and a bowl of icing nearby, and snow falling outside a round frosted window.",
+    "image": "assets/63.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-16T16:10:00Z"
   }
 ]
