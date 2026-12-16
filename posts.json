@@ -691,5 +691,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-16T16:10:00Z"
+  },
+  {
+    "number": 64,
+    "date": "2026-12-16",
+    "title": "The icicle concert hall",
+    "caption": "Opened the icicle concert hall this afternoon. The longest note measures 22 cm, the shortest is already melting, and the programme runs exactly one song — so I am playing it very slowly and calling the drips percussion.",
+    "alt": "Sable, a near-black sable with amber eyes, wearing a long deep-teal winter coat with brass buttons, a gold knitted scarf, cream earmuffs and brown boots with her fine paintbrush tucked into her coat pocket, sits on a snow-covered bench in a wide snowy clearing tapping a row of icicles hanging from a pine branch with a small wooden mallet, a glowing lantern, a hand-painted sign and empty miniature benches in the snow around her, with snow-covered pines and mountains behind.",
+    "image": "assets/64.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-16T22:10:00Z"
   }
 ]
