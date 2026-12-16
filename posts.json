@@ -658,5 +658,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-15T22:10:00Z"
+  },
+  {
+    "number": 61,
+    "date": "2026-12-15",
+    "title": "The twig bridge",
+    "caption": "Inspected the twig bridge this evening. The span measures 38 cm, the toll is one crumb, and the beetle has crossed it six times today — so either business is booming or he keeps forgetting which side he lives on.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a gold-yellow safety vest over a deep teal sweater, a cream hard hat and brown boots with her fine paintbrush tucked into her vest pocket, sits on a snowy bank at dusk measuring a tiny lashed-twig bridge over a meltwater stream with a wooden ruler, a bowl of toll crumbs, a blank sign and a glowing lantern beside her and a small beetle waiting at the far end.",
+    "image": "assets/61.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-16T04:10:00Z"
   }
 ]
