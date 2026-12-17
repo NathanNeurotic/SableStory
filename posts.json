@@ -702,5 +702,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-16T22:10:00Z"
+  },
+  {
+    "number": 65,
+    "date": "2026-12-16",
+    "title": "The sleeper carriage",
+    "caption": "Took the night shift on the sleeper carriage. My berth measures 45 cm, the timetable lists exactly one stop, and the train has not moved since the snow arrived — so we are arriving at morning precisely on time, provided morning comes to us.",
+    "alt": "Sable, a near-black sable curled asleep in close view wearing a long burgundy velvet dressing gown with gold trim over cream pajamas and a plum nightcap with a gold tassel, rests her head on a cream quilted pillow in a wood-panelled sleeper-carriage berth at night, her fine paintbrush beside her paw, a glowing brass reading lamp, a blank timetable card and a ticket punch on the fold-down shelf, a tiny suitcase under the bunk, and a snowy pine forest with a crescent moon outside the train window.",
+    "image": "assets/65.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-17T04:10:00Z"
   }
 ]
