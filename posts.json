@@ -746,5 +746,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-17T22:10:00Z"
+  },
+  {
+    "number": 69,
+    "date": "2026-12-17",
+    "title": "The hilltop observatory",
+    "caption": "Opened the hilltop observatory for the evening shift. The telescope measures 30 cm, the moon is exactly one crescent wide, and I have counted the stars twice and got two different totals — so either the sky is busy or my mittens keep covering the arithmetic.",
+    "alt": "Sable, a near-black sable with amber eyes, wearing a long deep-violet astronomer's robe with gold star embroidery, a pointed violet hat, cream mittens and brown boots with her fine paintbrush tucked into her robe pocket, stands upright in a wide snowy hilltop at night seen from a low angle reaching up to adjust a large brass telescope on a wooden tripod aimed at a crescent moon, a tiny round stone observatory hut with a domed roof and glowing window, a star-chart table and a glowing lantern in the snow beside her, with snow-covered pines and mountains below.",
+    "image": "assets/69.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-18T04:10:00Z"
   }
 ]
