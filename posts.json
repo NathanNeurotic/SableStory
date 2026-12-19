@@ -801,5 +801,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-19T04:10:00Z"
+  },
+  {
+    "number": 74,
+    "date": "2026-12-19",
+    "title": "The dawn weather station",
+    "caption": "Opened the dawn weather station before sunrise. The thermometer reads exactly one scarf below comfortable, the wind vane has pointed north three times and west once for variety — so I am forecasting snow, with a small chance of indecision.",
+    "alt": "Sable, a near-black sable seen from behind in a scarlet-red hooded snowsuit with cream mittens and brown snow boots, her fine paintbrushes tucked into her snowsuit pocket, stands small in a wide snowy dawn landscape beside a tiny wooden weather-instrument shelter with a thermometer, a wind vane, a snow-gauge ruler in a drift and a blank wooden sign, with pine trees, falling snow and a pink-and-gold sunrise over distant hills.",
+    "image": "assets/74.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-19T10:10:00Z"
   }
 ]
