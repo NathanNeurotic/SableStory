@@ -867,5 +867,16 @@
     "scheduledFor": "2026-12-20T16:10:00Z",
     "title": "The ice rink",
     "width": 1600
+  },
+  {
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes, wearing a tall cream baker's hat and a cream double-breasted baker's jacket with plum trim and brass buttons with her fine paintbrush tucked into her jacket pocket, sits in three-quarter view at a wooden table in a cozy miniature gingerbread bakery piping white icing onto a tiny gingerbread house, a tray with two more gingerbread houses, a bowl of gumdrops, a brass ruler, a glowing lantern and a blank wooden sign beside her, shelves of spice jars behind her, and snow falling outside a round frosted window.",
+    "caption": "Opened the gingerbread bakery this afternoon. The smallest house measures 5 cm, the roofline is exactly one gumdrop off level, and quality control has eaten two chimneys — so I am calling the third house structurally sound and keeping my paws where I can see them.",
+    "date": "2026-12-20",
+    "height": 1600,
+    "image": "assets/80.webp",
+    "number": 80,
+    "scheduledFor": "2026-12-20T22:10:00Z",
+    "title": "The gingerbread bakery",
+    "width": 1600
   }
 ]
