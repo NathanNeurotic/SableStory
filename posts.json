@@ -911,5 +911,16 @@
     "scheduledFor": "2026-12-21T16:10:00Z",
     "title": "The observatory logbook",
     "width": 1600
+  },
+  {
+    "alt": "Sable, a near-black sable with amber eyes, wearing rust-orange corduroy overalls over a cream turtleneck sweater and brown boots with her fine paintbrush tucked into her overalls bib pocket, stands upright in a cozy hollow-stump candle library reaching up with both paws to place a tall lit cream candle on a wooden shelf lined with candles in brass holders, an open blank ledger, blank loan tags, a brass ruler and a steaming mug on the counter beside her, and snow falling outside a round window.",
+    "caption": "Opened the solstice candle library for the longest night. The tallest candle measures 9 cm, loans are due back by sunrise, and I have already borrowed the same one twice — so either demand is high or I keep forgetting where I put the light.",
+    "date": "2026-12-21",
+    "height": 1600,
+    "image": "assets/84.webp",
+    "number": 84,
+    "scheduledFor": "2026-12-21T22:10:00Z",
+    "title": "The solstice candle library",
+    "width": 1600
   }
 ]
