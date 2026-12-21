@@ -900,5 +900,16 @@
     "scheduledFor": "2026-12-21T10:10:00Z",
     "title": "The birdseed café",
     "width": 1600
+  },
+  {
+    "alt": "Sable, a near-black sable curled asleep in close view wearing deep teal fleece pajamas patterned with tiny cream stars and a matching nightcap with a cream pom-pom, her fine paintbrush tucked into her pajama pocket, rests on a round plum cushion in a cozy miniature observatory beside an open logbook with a pawprint on the page, a small brass telescope on a tripod, rolled star charts and a glowing lantern, with snow falling beyond a round frosted window at winter dawn.",
+    "caption": "Closed the observatory logbook at dawn. I counted exactly forty-one stars before the sky paled, the telescope measures 30 cm, and the final entry appears to be a pawprint — so I am filing it under observations and taking the rest of the shift horizontally.",
+    "date": "2026-12-21",
+    "height": 1600,
+    "image": "assets/83.webp",
+    "number": 83,
+    "scheduledFor": "2026-12-21T16:10:00Z",
+    "title": "The observatory logbook",
+    "width": 1600
   }
 ]
