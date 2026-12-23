@@ -977,5 +977,16 @@
     "scheduledFor": "2026-12-23T04:10:00Z",
     "title": "The wreath workshop",
     "width": 1600
+  },
+  {
+    "number": 90,
+    "date": "2026-12-23",
+    "title": "The chimney sweep",
+    "caption": "Took the chimney sweep's round before breakfast. The flue measures 12 cm across, the soot came out in exactly one tidy puff, and my cream scarf is now evidence — so I am billing the roof and washing the scarf, in that order.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a charcoal-grey flat cap, a brown tweed waistcoat over a cream shirt, a cream scarf with a small soot smudge and brown boots with her fine paintbrush tucked into her waistcoat pocket, sits on a snow-covered miniature cottage rooftop at winter dawn holding a long chimney brush beside a small red-brick chimney with a puff of soot rising, a coiled rope, a wooden ruler, a metal bucket, a glowing brass lantern and a blank wooden sign beside her, with snowy rooftops and pine trees behind.",
+    "image": "assets/90.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-23T10:10:00Z"
   }
 ]
