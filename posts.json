@@ -988,5 +988,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-23T10:10:00Z"
+  },
+  {
+    "number": 91,
+    "date": "2026-12-23",
+    "title": "The sled taxi",
+    "caption": "Opened the sled taxi rank this morning. The route down the lane measures 6 m, capacity is exactly one passenger, and the first fare is a single acorn — so we are departing on time, provided nobody asks where the acorn is going.",
+    "alt": "Sable, a near-black sable seen from behind wearing a long deep-teal winter coat with cream fur trim, a cream fur hat, a red knitted scarf, cream mittens and brown boots with her fine paintbrushes and a wooden ruler tucked into her coat pocket, stands small in a wide snowy lane between snow-laden pines holding the rope of a small wooden sled with a cushioned seat, a glowing brass lantern and one large acorn, beside a blank wooden sign with sled tracks curving toward distant snowy hills in morning light.",
+    "image": "assets/91.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-23T16:10:00Z"
   }
 ]
