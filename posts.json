@@ -1032,5 +1032,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-24T10:10:00Z"
+  },
+  {
+    "number": 95,
+    "date": "2026-12-24",
+    "title": "The cookie bakery",
+    "caption": "Opened the cookie bakery this morning. The tray holds exactly nine gingerbread stars, the largest measures 7 cm, and one is already missing a point — so quality control has been thorough, and possibly hungry.",
+    "alt": "Sable, a near-black sable with a cream chest patch and amber eyes wearing a plum dress, a cream baker's apron with her fine paintbrush tucked into its pocket and a small cream baker's cap, sits in three-quarter view at a wooden table in a cozy miniature cookie bakery kitchen beside a tray of nine golden gingerbread star cookies, one missing a point, with a bowl of white icing, a wooden ruler, a steaming mug of cocoa, a blank wooden sign, a glowing brick oven and snow falling beyond a round frosted window.",
+    "image": "assets/95.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-24T16:10:00Z"
   }
 ]
