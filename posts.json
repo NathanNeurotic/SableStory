@@ -1098,5 +1098,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-25T22:10:00Z"
+  },
+  {
+    "number": 101,
+    "date": "2026-12-25",
+    "title": "The snow gauge",
+    "caption": "Took the evening reading at the snow gauge. The fullest jar holds exactly 3 cm, the ledger has one very confident line in it, and the snow is still falling faster than I can file it — so tomorrow's page is already spoken for.",
+    "alt": "Sable, a near-black sable with amber eyes wearing an olive-green explorer vest over a cream cable-knit sweater, a brown wide-brim explorer hat, a rust-red knitted scarf and brown boots with her fine paintbrush tucked into her vest pocket, sits on a wooden stool in head-on medium view at a tiny outdoor snow-gauge station at winter dusk holding up a glass jar part-filled with snow, with two more snow jars, an upright wooden ruler, an open blank ledger, a glowing brass lantern, a steaming mug and a blank wooden sign on the table and snow falling among pine trees behind her.",
+    "image": "assets/101.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-26T04:10:00Z"
   }
 ]
