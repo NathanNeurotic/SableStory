@@ -1384,5 +1384,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2027-01-01T16:10:00Z"
+  },
+  {
+    "number": 127,
+    "date": "2027-01-01",
+    "title": "The rolling library",
+    "caption": "Opened the rolling library for the afternoon round. The lane climbs 40 m before the first cottage, the cart leans a full 10° into the hill, and every book is due back by the time I roll down again — which, given the gradient, may be sooner than the readers expect.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a rust-red waistcoat over a cream shirt, sage-green knickerbockers and brown boots with her fine paintbrushes tucked at the back of her waistcoat, leans diagonally forward pushing a small two-wheeled wooden book cart uphill along a dirt lane in a wide summer view, one hind foot planted and the other trailing mid-step with her tail streaming out, head turned toward the viewer, the cart carrying cloth-bound books under a striped canvas canopy beside a blank wooden sign, with wildflowers, an oak tree and rolling green hills beyond.",
+    "image": "assets/127.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2027-01-01T22:10:00Z"
   }
 ]
