@@ -1373,5 +1373,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2027-01-01T10:10:00Z"
+  },
+  {
+    "number": 126,
+    "date": "2027-01-01",
+    "title": "The market scales",
+    "caption": "Opened the market scales for the afternoon. The biggest pumpkin outweighs me by exactly one acorn, so I have certified myself as the official counterweight and charged it accordingly.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a navy-blue market keeper's long coat with brass buttons over a cream-and-gold striped shirt, a gold-and-plum striped flat cap and brown boots with her fine paintbrush tucked into her coat pocket, hangs suspended by both forepaws from the chains of a large brass balance scale in an autumn market, hind legs tucked up and tail curving behind her, balancing a large orange pumpkin and a single acorn on the opposite pan among crates of apples and cabbages under a striped awning.",
+    "image": "assets/126.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2027-01-01T16:10:00Z"
   }
 ]
