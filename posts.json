@@ -1362,5 +1362,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2027-01-01T04:10:00Z"
+  },
+  {
+    "number": 125,
+    "date": "2027-01-01",
+    "title": "The greenhouse round",
+    "caption": "Opened the greenhouse for the morning round. Forty seedlings stand between 3 and 9 cm tall, the tallest leans a full 10° toward the glass, and the watering can holds exactly enough for all forty — provided I do not get ambitious about the empty pot, which is, I suspect, optimistic.",
+    "alt": "Sable, a near-black sable with amber eyes and a cream chest patch wearing a plum corduroy dungaree dress over a cream-and-gold striped shirt, a cream headscarf and brown boots with her fine paintbrush tucked into her chest pocket, perches front-facing on the edge of a tall wooden potting bench in a sunlit miniature greenhouse with her hind legs dangling at different heights, tipping a small sage-green watering can down toward rows of seedlings in terracotta pots below, with an empty terracotta pot, a wooden ruler, a blank wooden sign, hanging plants and arched glass panes around her in warm spring morning light.",
+    "image": "assets/125.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2027-01-01T10:10:00Z"
   }
 ]
