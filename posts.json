@@ -1417,5 +1417,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2027-01-02T10:10:00Z"
+  },
+  {
+    "number": 130,
+    "date": "2027-01-02",
+    "title": "The night observatory",
+    "caption": "Opened the night observatory for the late shift. The chart covers exactly 40° of sky, the brightest star sits 12° past the chimney, and my blanket is precisely one sable long — so I have logged the universe from a horizontal position and found it agreeably overhead.",
+    "alt": "Sable, a near-black sable with amber eyes and a cream chest patch wearing a long deep-indigo wool coat with brass buttons over a cream shirt, a mustard-gold scarf and brown boots with her fine paintbrush tucked into her coat pocket, lies flat on her back diagonally across a cream-and-plum striped woven blanket on a rooftop at night seen from a low side angle, knees bent at different heights with one leg crossed over the other and her tail curving across the blanket, holding a cream star chart overhead in both forepaws and looking up at it, beside a brass telescope on a wooden tripod, a glowing lantern, a wooden ruler and a blank wooden sign, with rooftop tiles, a brick chimney and a starry violet sky with a crescent moon behind her.",
+    "image": "assets/130.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2027-01-02T16:10:00Z"
   }
 ]
