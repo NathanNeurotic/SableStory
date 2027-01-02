@@ -1395,5 +1395,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2027-01-01T22:10:00Z"
+  },
+  {
+    "number": 128,
+    "date": "2027-01-01",
+    "title": "The pond patrol",
+    "caption": "Opened the pond patrol for the evening. The ice measures 12 cm at the cleared patch, my route is exactly three laps, and stopping takes a full 4 m of good intentions — so I have scheduled all decisions well before the reeds.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a long deep-teal wool skating coat with brass buttons over a cream skirt, a gold knitted scarf, cream earmuffs and brown ice skates with her fine paintbrush tucked into her coat pocket, glides on one skate across a frozen pond at winter dusk seen from a low three-quarter front angle, her other leg extended behind her and both forepaws held out for balance, with curving skate tracks on the ice, glowing brass lanterns on wooden posts, a blank wooden sign and a wooden ruler in the snow, and snow-dusted pines behind her as snow falls.",
+    "image": "assets/128.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2027-01-02T04:10:00Z"
   }
 ]
